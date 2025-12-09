@@ -1,0 +1,10 @@
+byte pair encoding:
+->character to token encoding - single character are encoded into tokens
+  a->token1
+  b->token2
+  c->token3
+->word to token encoding =single words are encoded into tokens
+  apple->token1
+  ball->token2
+  cat->token3
+->
